@@ -60,7 +60,7 @@ Amazon EKS · Argo CD · CI/CD
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ge-onu&bg_color=00000000&color=8B9099&line=7C8CF2&point=E9A497&area=true&area_color=7C8CF2&hide_border=true&hide_title=true&grid=false&radius=8"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ge-onu&bg_color=00000000&color=8B9099&line=7C8CF2&point=E9A497&area=true&area_color=7C8CF2&hide_border=true&hide_title=true&grid=false&radius=8"
     width="92%"
     alt="GitHub activity graph"
   />
