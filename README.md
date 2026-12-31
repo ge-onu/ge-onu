@@ -7,7 +7,12 @@
 최우수상을 받은 5인 팀 프로젝트 Mealplanning에서 AI 기능 개발을 맡아, 레시피 재료를 골라내는 모델의 실제 성능을 직접 검증하고 끌어올렸습니다.<br>
 교육 과정에서는 쿠버네티스 클러스터와 이미지 저장소(Harbor)를 직접 구성했습니다.
 
-**[Portfolio](https://geonu.site)** · [이력서 PDF](https://geonu.site/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/geonwooleekr) · [Email](mailto:goonbam009@gmail.com)
+<p>
+  <a href="https://geonu.site"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.png"><img src="./assets/btn-portfolio-light.png" alt="Portfolio" height="30"></picture></a>
+  <a href="https://geonu.site/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-dark.png"><img src="./assets/btn-resume-light.png" alt="이력서 PDF" height="30"></picture></a>
+  <a href="https://www.linkedin.com/in/geonwooleekr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.png"><img src="./assets/btn-linkedin-light.png" alt="LinkedIn" height="30"></picture></a>
+  <a href="mailto:goonbam009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.png"><img src="./assets/btn-email-light.png" alt="Email" height="30"></picture></a>
+</p>
 
 ### 대표 사례
 
@@ -69,12 +74,12 @@
   />
 </p>
 
-<div align="right">
+<h6 align="right">
 <details>
-<summary><sub>비공개 저장소 10개 보기</sub></summary>
+<summary>비공개 저장소 살펴보기</summary>
 <div align="left">
 
-<sub>개인 정보와 운영 자료가 들어 있어 코드는 비공개로 두었습니다. 만드는 데 AI 코딩 도구를 함께 썼습니다.</sub>
+개인 정보와 운영 자료가 들어 있어 코드는 비공개로 두었습니다. 만드는 데 AI 코딩 도구를 함께 썼습니다.
 
 | 저장소 | 설명 |
 |---|---|
@@ -91,4 +96,4 @@
 
 </div>
 </details>
-</div>
+</h6>
