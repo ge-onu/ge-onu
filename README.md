@@ -11,7 +11,7 @@
   <a href="https://geonu.site"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.png"><img src="./assets/btn-portfolio-light.png" alt="Portfolio" height="28"></picture></a>
   <a href="https://geonu.site/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-dark.png"><img src="./assets/btn-resume-light.png" alt="이력서 PDF" height="28"></picture></a>
   <a href="https://www.linkedin.com/in/geonwooleekr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.png"><img src="./assets/btn-linkedin-light.png" alt="LinkedIn" height="28"></picture></a>
-  <a href="mailto:goonbam009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.png"><img src="./assets/btn-email-light.png" alt="Email" height="28"></picture></a>
+  <a href="mailto:goonbam009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-contact-dark.png"><img src="./assets/btn-contact-light.png" alt="Contact (Email)" height="28"></picture></a>
 </p>
 
 ### 대표 사례
